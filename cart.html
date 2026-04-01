@@ -1,0 +1,33 @@
+:<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кошик | Beauty Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">💄 Beauty Shop</a>
+            <div class="menu">
+                <a href="index.html">Головна</a>
+                <a href="catalog.html">Каталог</a>
+                <a href="cart.html">Кошик (<span id="cart-count">0</span>)</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container">
+        <h2>Ваш кошик</h2>
+        <div id="cart-items" class="cart-list">
+            </div>
+        <div class="cart-summary">
+            <h3>Разом: <span id="total-price">0</span> грн</h3>
+            <button class="btn-main" onclick="clearCart()">Очистити кошик</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог | Beauty Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">💄 Beauty Shop</a>
+            <div class="menu">
+                <a href="index.html">Головна</a>
+                <a href="catalog.html">Каталог</a>
+                <a href="cart.html">Кошик (<span id="cart-count">0</span>)</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container">
+        <h2>Каталог товарів</h2>
+        <div class="products-grid">
+            <div class="card">
+                <div class="img-placeholder">💄</div>
+                <h3>Помада</h3>
+                <p class="price">300 грн</p>
+                <button onclick="addToCart('Помада', 300)">Додати в кошик</button>
+            </div>
+
+            <div class="card">
+                <div class="img-placeholder">👁️</div>
+                <h3>Туш</h3>
+                <p class="price">250 грн</p>
+                <button onclick="addToCart('Туш', 250)">Додати в кошик</button>
+            </div>
+
+            <div class="card">
+                <div class="img-placeholder">✨</div>
+                <h3>Пудра</h3>
+                <p class="price">400 грн</p>
+                <button onclick="addToCart('Пудра', 400)">Додати в кошик</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
